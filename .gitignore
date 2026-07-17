@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+data/generated/synthetic_population.csv.gz
+data/generated/synthetic_population_sample.csv
+
+.vscode/
+.DS_Store
+Thumbs.db
+# Generated model artifacts
+artifacts/
+models/
+*.joblib
+*.pkl
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example

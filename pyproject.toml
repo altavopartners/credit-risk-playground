@@ -1,0 +1,19 @@
+[project]
+name = "credit-risk-playground-v2-foundation"
+version = "0.1.0"
+description = "Canonical data loading, feature engineering, and synthetic population generation for Credit Risk Playground V2."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "pandas>=2.2,<3.0",
+  "numpy>=1.26,<3.0",
+  "openpyxl>=3.1,<4.0",
+  "scikit-learn>=1.4,<2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,9 @@
+{
+  "rows": 27520,
+  "borrowers": 5000,
+  "default_rate": 0.09,
+  "periods_min": 3,
+  "periods_max": 8,
+  "validation_pass": true,
+  "seed": 20260717
+}
